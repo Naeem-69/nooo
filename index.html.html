@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💕 For My Love [Her Name] 💕</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(-45deg, #ff9a9e, #fecfef, #fecfef, #ff9a9e);
+            background-size: 400% 400%;
+            animation: gradientShift 15s ease infinite;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            overflow: hidden;
+            position: relative;
+        }
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        .heart { font-size: 6rem; animation: heartbeat 1.5s ease-in-out infinite; }
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+        
+        .container {
+            background: rgba(255,255,255,0.95);
+            padding: 3rem 2rem;
+            border-radius: 30px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            max-width: 500px;
+            backdrop-filter: blur(10px);
+            animation: slideUp 1s ease-out;
+        }
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(50px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        h1 { 
+            font-size: 2.5rem; 
+            color: #e91e63; 
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+        .love-note {
+            font-size: 1.3rem;
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 2rem;
+        }
+        .photo-frame {
+            width: 200px; height: 200px;
+            margin: 2rem auto;
+            border-radius: 50%;
+            overflow: hidden;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+            animation: float 3s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        .photo-frame img { width: 100%; height: 100%; object-fit: cover; }
+        
+        .memories {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+        .memory {
+            background: linear-gradient(45deg, #ff9a9e, #fecfef);
+            padding: 1rem;
+            border-radius: 15px;
+            font-size: 0.9rem;
+            color: #e91e63;
+            font-weight: bold;
+        }
+        
+        .forever { 
+            font-size: 1.5rem; 
+            color: #e91e63; 
+            margin-top: 2rem;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="heart">💖</div>
+        <h1>[Her Name Here] 💕</h1>
+        <p class="love-note">
+            Every time I see you, my heart skips a beat. 
+            You're my sunshine, my everything. 
+            I love you more than words can say! 🌹
+        </p>
+        
+        <!-- ADD YOUR PHOTO HERE -->
+        <div class="photo-frame">
+            <img src="https://via.placeholder.com/200x200/e91e63/fff?text=💕+Her+Photo" alt="Our Love">
+        </div>
+        
+        <div class="memories">
+            <div class="memory">First Date ☕</div>
+            <div class="memory">That Beach Trip 🏖️</div>
+            <div class="memory">Late Night Talks 🌙</div>
+            <div class="memory">Forever Together 💍</div>
+        </div>
+        
+        <p class="forever">I love you today, tomorrow, and always ❤️</p>
+    </div>
+</body>
+</html>
